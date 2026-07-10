@@ -1,8 +1,8 @@
 {
   "entry": "server.py",
-  "challenge_id": "pnc-pm-agent",
-  "type": "mcp",
-  "runtime_version": "python3.10",
+  "challenge_id": "pm-agent-challenge-1",
+  "type": "python",
+  "runtime_version": "3.11",
   "run_command": "python server.py",
   "timeout_seconds": 30,
   "env_file": "env_vars.json",
