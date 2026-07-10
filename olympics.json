@@ -1,0 +1,6 @@
+{
+  "entry_point": "server.py",
+  "name": "PM Agent",
+  "description": "MCP server with 4 PM decision tools: prioritize_backlog, analyze_feedback, assess_capacity, map_dependencies",
+  "version": "1.0.0"
+}
