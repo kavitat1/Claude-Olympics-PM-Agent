@@ -48,27 +48,13 @@ def get_feedback():
 
 
 def get_roster():
-    """Load team roster — grading harness provides team_roster.json; local dev uses sample_roster.json."""
-    for name in ("team_roster.json", "sample_roster.json"):
-        fp = DATA_DIR / name
-        if fp.exists():
-            with open(fp) as f:
-                return json.load(f)
-    raise FileNotFoundError(
-        "No roster file found. Expected team_roster.json (or sample_roster.json for local dev) in data dir."
-    )
+    """Load team roster from PM_AGENT_DATA directory (team_roster.json injected at eval time)."""
+    return load_json("team_roster.json")
 
 
 def get_dep_map():
-    """Load dependency map — grading harness provides dependency_map.json; local dev uses sample_dependencies.json."""
-    for name in ("dependency_map.json", "sample_dependencies.json"):
-        fp = DATA_DIR / name
-        if fp.exists():
-            with open(fp) as f:
-                return json.load(f)
-    raise FileNotFoundError(
-        "No dependency file found. Expected dependency_map.json (or sample_dependencies.json for local dev) in data dir."
-    )
+    """Load dependency map from PM_AGENT_DATA directory (dependency_map.json injected at eval time)."""
+    return load_json("dependency_map.json")
 
 
 # ---------------------------------------------------------------------------

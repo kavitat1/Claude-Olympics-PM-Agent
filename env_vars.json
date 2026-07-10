@@ -1,0 +1,7 @@
+{
+  "PM_AGENT_DATA": {
+    "description": "Absolute path to the directory containing product_backlog.json, customer_feedback.json, sprint_history.json, team_roster.json, and dependency_map.json. Defaults to ./data when not set.",
+    "required": false,
+    "default": "./data"
+  }
+}
