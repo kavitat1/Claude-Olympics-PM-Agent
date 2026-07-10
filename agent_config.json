@@ -1,5 +1,11 @@
 {
-  "entry_point": "server.py",
+  "entry": "server.py",
+  "challenge_id": "pnc-pm-agent",
+  "type": "mcp",
+  "runtime_version": "python3.10",
+  "run_command": "python server.py",
+  "timeout_seconds": 30,
+  "env_file": "env_vars.json",
   "name": "PM Agent",
   "description": "MCP server with 4 PM decision tools: prioritize_backlog, analyze_feedback, assess_capacity, map_dependencies",
   "version": "1.0.0"
